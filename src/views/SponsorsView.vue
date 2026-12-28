@@ -22,17 +22,6 @@ export default defineComponent({
           url: "https://www.athion.net",
         },
         {
-          title: "Crowdin",
-          img: "https://support.crowdin.com/assets/logos/crowdin-dark-symbol.png",
-          text:
-            "Crowdin Enterprise is a cloud-based solution that streamlines localization management for your team. " +
-            "It's the perfect place to effectively manage all of your multilingual content. " +
-            "We're using Crowdin Enterprise to manage and work on translations for our software. " +
-            "Crowdin Enterprise is a completely new product built for companies and organizations. " +
-            "Gain more control over localization with enterprise-level security, customization, and flexibility.",
-          url: "https://crowdin.com/enterprise",
-        },
-        {
           title: "JetBrains",
           img: "https://i.imgur.com/uNb5fMb.png",
           text:
